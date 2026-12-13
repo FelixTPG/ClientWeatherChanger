@@ -16,7 +16,8 @@ processResources {
 	def version = project.version
 	inputs.property "version", version
 	filesMatching("fabric.mod.json") {
-		expand "version": version
+		// Keeps the \n escapes in the description intact instead of turning them into raw newlines.
+		expand(["version": version]) { escapeBackslash = true }
 	}
 }
 
