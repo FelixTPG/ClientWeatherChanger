@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "clientweather.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"LevelMixin",
+		"ClientLevelMixin",
+		"WeatherEffectRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
