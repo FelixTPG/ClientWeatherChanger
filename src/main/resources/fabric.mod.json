@@ -3,18 +3,26 @@
 	"id": "clientweather",
 	"version": "${version}",
 	"name": "Client Weather",
-	"description": "Clientseitiges Wetter per Befehl: /cweather snow, rain, thunder, blizzard, clear, server. Nur visuell, der Server merkt nichts.",
-	"authors": ["Felix Bleicher"],
+	"description": "Ändert das Wetter nur bei dir – der Server merkt nichts davon. Lass es auf jedem Server und in jedem Biom schneien, auch in der Wüste.\n\nBefehle:\n/cweather snow – Schneefall\n/cweather blizzard – Schneesturm\n/cweather rain – Regen\n/cweather thunder – Gewitter\n/cweather clear – klarer Himmel\n/cweather server – echtes Server-Wetter\n/cweather intensity <1-100> – Stärke\n/snowfall – Schnee an/aus",
+	"authors": [
+		"FelixTPG"
+	],
 	"contact": {
+		"homepage": "https://github.com/FelixTPG/ClientWeatherChanger",
 		"sources": "https://github.com/FelixTPG/ClientWeatherChanger",
 		"issues": "https://github.com/FelixTPG/ClientWeatherChanger/issues"
 	},
 	"license": "MIT",
+	"icon": "assets/clientweather/icon.png",
 	"environment": "client",
 	"entrypoints": {
-		"client": ["clientweather.ClientWeatherMod"]
+		"client": [
+			"clientweather.ClientWeatherMod"
+		]
 	},
-	"mixins": ["clientweather.mixins.json"],
+	"mixins": [
+		"clientweather.mixins.json"
+	],
 	"depends": {
 		"fabricloader": ">=0.18.0",
 		"minecraft": ">=26.1",
