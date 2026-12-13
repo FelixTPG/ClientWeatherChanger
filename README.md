@@ -33,7 +33,7 @@ In-game messages are in German.
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) for your Minecraft version.
 2. Put [Fabric API](https://modrinth.com/mod/fabric-api) into your `mods` folder (only its command module is needed).
-3. Put `clientweather-<version>.jar` into your `mods` folder.
+3. Download `clientweather-<version>.jar` from [Releases](https://github.com/FelixTPG/ClientWeatherChanger/releases) and put it into your `mods` folder.
 
 Requires Java 25, like Minecraft 26.x itself.
 
@@ -71,6 +71,10 @@ Minecraft 26.x is no longer obfuscated, so the mixins target Mojang's own names 
 ```
 
 Needs JDK 25. The jar ends up in `build/libs/`. It is compiled against Minecraft 26.3; `fabric.mod.json` declares `>=26.1`.
+
+## Releases
+
+Every push to `main` builds the mod and publishes it as GitHub release `v<version>`, with the version taken from `gradle.properties`. Pushing without a version bump replaces the release of the current version; bump `version` to keep the old one.
 
 ## License
 
